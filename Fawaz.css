@@ -1,0 +1,218 @@
+*{
+	padding: 0px;
+	margin: 0px;
+}
+
+body{
+	background: black;
+}
+
+.nav{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+nav{
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	width: 80%;
+	height: auto;
+	background: white;
+	align-items: center;
+	border-bottom-right-radius: 30px;
+	padding-inline: 30px;
+	padding-block: 25px;
+}
+
+nav .brand{
+	color: black;
+	font-size: 30px;
+	font-weight: 700;
+}
+
+/*nav .toggle{
+	color: black;
+	font-size: 20px;
+	font-weight: 600;
+}*/
+
+nav .menu{
+	display: flex;
+	justify-content: space-between;
+	gap: 1rem;
+}
+
+nav ol{
+	list-style-type: none;
+}
+
+nav .menu li a{
+	text-decoration: none;
+	color: black;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+nav .menu li a:hover{
+	background: black;
+	color: white;
+	font-size: 12px;
+	font-weight: 650;
+	padding-block: 7px;
+	padding-inline: 10px;
+	border-radius: 8px;
+	transition: ease 2.3s all;
+}
+
+.button{
+	background: white;
+	padding-block: 25px;
+	padding-inline: 90px;
+	border-bottom-left-radius: 30px;
+}
+
+button{
+	background: transparent;
+	border:solid;
+	border-radius: 25px;
+	border-color: black;
+	width: 150%;
+	height: 35px;
+	cursor: pointer;
+}
+
+button:hover{
+	background: black;
+	border: solid;
+	color: white;
+	border-radius: 25px;
+	border-color: white;
+	transition: ease 2s all;
+}
+
+header{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	height: auto;
+	background: black;
+}
+
+span{
+	display: flex;
+	gap: 2.5rem;
+}
+
+.header1{
+	color: white;
+	font-size: 25px;
+	padding: 50px;
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+}
+
+.header2{
+	/*background-image: url(../img/h6.jpg);
+	background-repeat: no-repeat;*/
+	object-fit: contain;
+	/*width: 50%;
+	height: 1000px;*/
+}
+
+.span button{
+	background: transparent;
+	color: white;
+	border: solid;
+	border-radius: 25px;
+	border-color: white;
+	width: 150px;
+	height: 35px;
+	cursor: default;
+}
+
+.span button:hover{
+	transition: all 1s each;
+	background: white;
+	color: black;
+}
+
+footer{
+	background: white;
+	height: auto;
+}
+
+#footer{
+	display: flex;
+	justify-content: space-between;
+	padding-inline: 90px;
+}
+
+.ft1{
+	padding: 70px;
+}
+
+.ft1 form label{
+	font-size: 20px;
+	font-weight: 400;
+}
+
+.ft1 form label input{
+	padding-block: 3px;
+	text-align: left;
+	padding-left: 5px;
+	width: 100%;
+	border-radius: 20px;
+}
+
+.ft1 form .sub{
+	background: transparent;
+	width: 50%;
+	cursor: pointer;
+	text-align: center;
+	color: black;
+	padding-block: 5px;
+	border: solid;
+	font-size: 15px;
+	font-weight: 500;
+}
+
+.ft1a{
+	padding: 100px;
+}
+
+.ft1a textarea{
+	background: transparent;
+	color: black;
+	border-color: black;
+}
+
+#footer .ft1a .sub{
+	background: transparent;
+	width: 50%;
+	cursor: pointer;
+	text-align: center;
+	color: black;
+	padding-block: 5px;
+	border: solid;
+	font-size: 15px;
+	font-weight: 500;
+}
+
+.ft2{
+	background: black;
+	color: white;
+	display: flex;
+	align-items: center;
+	gap: 70%;
+	padding-inline: 150px;
+	padding-block: 20px;
+	font-size: 17px;
+	font-weight: 800;
+}
+
+.ft2 h4{
+	text-align: center;
+}
